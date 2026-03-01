@@ -59,6 +59,8 @@ def speech_To_Text_Python():
     print_thread = threading.Thread(target=print_loop)
     stt_thread.start()
     print_thread.start()
+
+    
     stt_thread.join()
     print_thread.join()
 
